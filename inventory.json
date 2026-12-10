@@ -1,7 +1,7 @@
 {
   "dealership": "Destination Mazda Vancouver",
-  "generated_at": "2026-11-18T21:11:04",
-  "vehicle_count": 321,
+  "generated_at": "2026-12-10T14:15:02",
+  "vehicle_count": 329,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -143,10 +143,10 @@
     },
     {
       "name": "Pre-Owned Vehicles",
-      "vin": "JM1BL1UF7D1756297",
+      "vin": "JM3KE4DY0E0314828",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/30aa70c0e6f1.html",
       "condition": "used",
-      "price": 17995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -159,10 +159,18 @@
     },
     {
       "name": "Pre-Owned Vehicles",
-      "vin": "JM1BL1UF7D1756297",
+      "vin": "JM3KE4DY0E0314828",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/9288c82e4a52.html",
       "condition": "used",
-      "price": 17995.0,
+      "price": 22995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Pre-Owned Vehicles",
+      "vin": "JM3KE4DY0E0314828",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/963500571aca.html",
+      "condition": "used",
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -175,50 +183,90 @@
     },
     {
       "name": "Pre-Owned Vehicles",
-      "vin": "JM1BL1UF7D1756297",
+      "vin": "JM3KE4DY0E0314828",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/592013522907.html",
       "condition": "used",
-      "price": 17995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
       "name": "Pre-Owned Vehicles",
-      "vin": "JM1BL1UF7D1756297",
+      "vin": "JM3KE4DY0E0314828",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/118dc7666690.html",
       "condition": "used",
-      "price": 17995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
       "name": "Pre-Owned Vehicles",
-      "vin": "JM1BL1UF7D1756297",
+      "vin": "JM3KE4DY0E0314828",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/e3590f36eb53.html",
       "condition": "used",
-      "price": 17995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
       "name": "Pre-Owned Vehicles",
-      "vin": "JM1BL1UF7D1756297",
+      "vin": "JM3KE4DY0E0314828",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/eaa4f2cc2938.html",
+      "condition": "used",
+      "price": 22995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Pre-Owned Vehicles",
+      "vin": "JM3KE4DY0E0314828",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/5d3503457d10.html",
       "condition": "used",
-      "price": 17995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
       "name": "Pre-Owned Vehicles",
-      "vin": "JM1BL1UF7D1756297",
+      "vin": "JM3KE4DY0E0314828",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/16fa6b33b03d.html",
+      "condition": "used",
+      "price": 22995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Pre-Owned Vehicles",
+      "vin": "JM3KE4DY0E0314828",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/576ac74f7367.html",
+      "condition": "used",
+      "price": 22995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Pre-Owned Vehicles",
+      "vin": "JM3KE4DY0E0314828",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/3596b579629f.html",
+      "condition": "used",
+      "price": 22995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Pre-Owned Vehicles",
+      "vin": "JM3KE4DY0E0314828",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/4f69bfb05cf3.html",
+      "condition": "used",
+      "price": 22995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Pre-Owned Vehicles",
+      "vin": "JM3KE4DY0E0314828",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/518ba8e28800.html",
       "condition": "used",
-      "price": 17995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
       "name": "Pre-Owned Vehicles",
-      "vin": "JM1BL1UF7D1756297",
+      "vin": "JM3KE4DY0E0314828",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/c9bbcaa5127b.html",
       "condition": "used",
-      "price": 17995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -1796,17 +1844,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2008 BMW 3 Series",
-      "vin": "WBAWB33528P134666",
-      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/4f69bfb05cf3.html",
-      "year": 2008,
-      "make": "BMW",
-      "model": "3 Series",
-      "condition": "used",
-      "price": 11890.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2014 Mazda CX-5",
       "vin": "JM3KE4DY0E0314828",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/d8508ec23b84.html",
@@ -1862,6 +1899,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2018 Mazda Mazda3",
+      "vin": "3MZBN1W3XJM256644",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/f5026827b911.html",
+      "year": 2018,
+      "make": "Mazda",
+      "model": "Mazda3",
+      "condition": "used",
+      "price": 20995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Mazda CX-3",
+      "vin": "JM1DKFC72K0435533",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/4dc4a7d52385.html",
+      "year": 2019,
+      "make": "Mazda",
+      "model": "CX-3",
+      "condition": "used",
+      "price": 12995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 Nissan Murano",
       "vin": "5N1AZ2DS8LN166657",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/50fa4addfc55.html",
@@ -1881,17 +1940,6 @@
       "model": "CX-5",
       "condition": "used",
       "price": 23995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Mazda CX-5",
-      "vin": "JM3KFBDM8M1131491",
-      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/16fa6b33b03d.html",
-      "year": 2021,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 27995.0,
       "price_currency": "CAD"
     },
     {
@@ -1939,6 +1987,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 Mazda Mazda3 Sport",
+      "vin": "JM1BPAK76M1341102",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/d2533401db57.html",
+      "year": 2021,
+      "make": "Mazda",
+      "model": "Mazda3",
+      "condition": "used",
+      "price": 21995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Mazda CX-30",
+      "vin": "3MVDMAB7XMM208684",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/d44e2e48109e.html",
+      "year": 2021,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "used",
+      "price": 20995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 Toyota RAV4",
       "vin": "2T3DWRFV2MW107396",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/848dbfffa918.html",
@@ -1958,6 +2028,28 @@
       "model": "Mazda3",
       "condition": "used",
       "price": 24495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Mazda CX-3",
+      "vin": "JM1DKFC78N1602380",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/413725c6b097.html",
+      "year": 2022,
+      "make": "Mazda",
+      "model": "CX-3",
+      "condition": "used",
+      "price": 22795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Mazda Mazda3",
+      "vin": "3MZBPACL2NM308286",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/ea83c8b04544.html",
+      "year": 2022,
+      "make": "Mazda",
+      "model": "Mazda3",
+      "condition": "used",
+      "price": 22495.0,
       "price_currency": "CAD"
     },
     {
@@ -1983,6 +2075,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Mazda MX-30 EV",
+      "vin": "JM1DRADB4P0200091",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/a436051942dd.html",
+      "year": 2023,
+      "make": "Mazda",
+      "model": "MX-30 EV",
+      "condition": "used",
+      "price": 17795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Mazda CX-5",
+      "vin": "JM3KFBCM4P0137977",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/97b163a8d137.html",
+      "year": 2023,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "used",
+      "price": 23995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Mazda CX-30",
       "vin": "3MVDMBBM3RM631478",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/f5b6029aae11.html",
@@ -1990,29 +2104,7 @@
       "make": "Mazda",
       "model": "CX-30",
       "condition": "used",
-      "price": 27495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mazda CX-5",
-      "vin": "JM3KFBEY5R0396142",
-      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/963500571aca.html",
-      "year": 2024,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 37495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mazda CX-5",
-      "vin": "JM3KFBDM0R0524026",
-      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/eaa4f2cc2938.html",
-      "year": 2024,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 31895.0,
+      "price": 25995.0,
       "price_currency": "CAD"
     },
     {
@@ -2060,17 +2152,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mazda CX-5",
-      "vin": "JM3KFBCL2S0706406",
-      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/3596b579629f.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 31995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Mazda Mazda3 Sport",
       "vin": "JM1BPAKM6S1787656",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/05be5753d813.html",
@@ -2112,17 +2193,6 @@
       "model": "Sentra",
       "condition": "used",
       "price": 20995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-90 MHEV",
-      "vin": "JM3KKEHC7T1366980",
-      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/used/576ac74f7367.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-90 MHEV",
-      "condition": "used",
-      "price": 56995.0,
       "price_currency": "CAD"
     },
     {
