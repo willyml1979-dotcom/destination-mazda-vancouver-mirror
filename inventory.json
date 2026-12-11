@@ -1,7 +1,7 @@
 {
   "dealership": "Destination Mazda Vancouver",
-  "generated_at": "2026-12-10T14:15:02",
-  "vehicle_count": 329,
+  "generated_at": "2026-12-10T17:22:05",
+  "vehicle_count": 330,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -792,23 +792,21 @@
       "vin": "JM3KMAHA6T0156250",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/ce3e068ae1b8.html",
       "condition": "new",
-      "price": 38663.0,
+      "price": 38775.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMCHA9T0149062",
+      "name": "New Vehicles in Inventory",
+      "vin": "3MZBPABL4TM518287",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/0b20321d703e.html",
-      "condition": "new",
-      "price": 44713.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "Mazda2026 CX-5 GX",
       "vin": "JM3KMAHA6T0158631",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/4bcd0b290f33.html",
       "condition": "new",
-      "price": 38763.0,
+      "price": 38794.0,
       "price_currency": "CAD"
     },
     {
@@ -816,7 +814,7 @@
       "vin": "JM3KMDHAXT0156804",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/6287c7f4bd01.html",
       "condition": "new",
-      "price": 49213.0,
+      "price": 49325.0,
       "price_currency": "CAD"
     },
     {
@@ -824,7 +822,7 @@
       "vin": "JM3KMAHA3T0159459",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/7eb9126f156a.html",
       "condition": "new",
-      "price": 38263.0,
+      "price": 38294.0,
       "price_currency": "CAD"
     },
     {
@@ -832,7 +830,7 @@
       "vin": "JM3KMCHA5T0158292",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/4b57b395aa27.html",
       "condition": "new",
-      "price": 44913.0,
+      "price": 45025.0,
       "price_currency": "CAD"
     },
     {
@@ -840,7 +838,7 @@
       "vin": "3MVDMBAY9TM206004",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/84b3773f6190.html",
       "condition": "new",
-      "price": 44063.0,
+      "price": 43844.0,
       "price_currency": "CAD"
     },
     {
@@ -848,7 +846,7 @@
       "vin": "3MVDMBDL5TM208462",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/e93e875047e1.html",
       "condition": "new",
-      "price": 41463.0,
+      "price": 41244.0,
       "price_currency": "CAD"
     },
     {
@@ -856,23 +854,21 @@
       "vin": "3MVDMBAY3TM208959",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/942051391418.html",
       "condition": "new",
-      "price": 44363.0,
+      "price": 44144.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-30 GT",
-      "vin": "3MVDMBDL4TM209148",
+      "name": "New Vehicles in Inventory",
+      "vin": "3MZBPABL4TM518287",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/1a599efe6739.html",
-      "condition": "new",
-      "price": 41413.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "Mazda2026 CX-5 GS",
       "vin": "JM3KMBHA4T0158634",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/d17b84e20a22.html",
       "condition": "new",
-      "price": 41713.0,
+      "price": 41744.0,
       "price_currency": "CAD"
     },
     {
@@ -880,7 +876,7 @@
       "vin": "JM3KKDHD5T1398636",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/ccc712830888.html",
       "condition": "new",
-      "price": 57343.0,
+      "price": 57344.0,
       "price_currency": "CAD"
     },
     {
@@ -888,7 +884,7 @@
       "vin": "JM3KKDHD7T1398640",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/5d67d310602d.html",
       "condition": "new",
-      "price": 57343.0,
+      "price": 57344.0,
       "price_currency": "CAD"
     },
     {
@@ -896,7 +892,7 @@
       "vin": "JM3KMAHA6T0161092",
       "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/edce95de27bb.html",
       "condition": "new",
-      "price": 38263.0,
+      "price": 38375.0,
       "price_currency": "CAD"
     },
     {
@@ -2864,6 +2860,17 @@
       "model": "Sport GT",
       "condition": "new",
       "price": 37744.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mazda3 Sport GX",
+      "vin": "JM1BPAKL6T1910509",
+      "url": "https://willyml1979-dotcom.github.io/destination-mazda-vancouver-mirror/new/e39c388e4021.html",
+      "year": 2026,
+      "make": "Mazda3",
+      "model": "Sport GX",
+      "condition": "new",
+      "price": 28644.0,
       "price_currency": "CAD"
     },
     {
